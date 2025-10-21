@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite | 15 Anos da Beatriz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Estilos adicionais para a foto */
+        .photo-section {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+        }
+        
+        .guest-photo {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            max-height: 300px;
+            object-fit: cover;
+        }
+        
+        .photo-caption {
+            margin-top: 15px;
+            font-style: italic;
+            color: #666;
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Beatriz Farias</h1>
+                <div class="age-number">15</div>
+                <p class="subtitle">É com grande alegria que convido você para celebrar comigo esta data tão especial, meus 15 anos!!!</p>
+            </div>
+        </header>
+
+        <!-- Seção da foto adicionada -->
+        <section class="photo-section">
+            <img src="./img/nenem.jpg" alt="Beatriz Farias" class="guest-photo">
+            <p class="photo-caption">Celebrando uma nova fase!</p>
+        </section>
+
+        <main>
+            <section class="details">
+                <div class="detail-card">
+                    <div class="icon">
+                        <i class="far fa-calendar-alt"></i>
+                    </div>
+                    <div class="info">
+                        <h3>Data</h3>
+                        <p>14 de Novembro de 2025</p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="icon">
+                        <i class="far fa-clock"></i>
+                    </div>
+                    <div class="info">
+                        <h3>Horário</h3>
+                        <p>20:00 horas</p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info">
+                        <h3>Local</h3>
+                        <p>Villa Hora - Maceió/AL</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="action-buttons">
+                <a href="https://maps.app.goo.gl/2ZgwxRtaH7tHihPT7" target="_blank" class="action-button location">
+                    <div class="button-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="button-text">
+                        <h3>Localização</h3>
+                        <p>Veja a localização no Google Maps</p>
+                    </div>
+                </a>
+
+                <a href="https://docs.google.com/document/d/164_maDV0w8W3-5HXA-l8pYTAVbCMjiPrt6GxLU-mrC8/edit?usp=sharing " target="_blank" class="action-button gifts">
+                    <div class="button-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="button-text">
+                        <h3>Lista de Presentes</h3>
+                        <p>Confira nossa lista de preferências</p>
+                    </div>
+                </a>
+            </section>
+
+            <section class="countdown">
+                <h2>Contagem Regressiva</h2>
+                <div class="countdown-container">
+                    <div class="countdown-item">
+                        <span id="days">26</span>
+                        <p>Dias</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="hours">00</span>
+                        <p>Horas</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="minutes">00</span>
+                        <p>Minutos</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="seconds">00</span>
+                        <p>Segundos</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Sua presença é o melhor presente! ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
